@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Shar Maung Maung App</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="index.css">
+</head>
+<body class="bg-white text-blue-900 min-h-screen">
+  <header class="bg-gradient-to-r from-blue-400 to-blue-200 p-6 text-center">
+    <h1 class="text-3xl font-bold">Shar Maung Maung App</h1>
+    <p class="mt-2">Facebook Marketing Tips & Content AI for your page</p>
+  </header>
+
+  <main class="p-6 max-w-3xl mx-auto">
+    <!-- Tips Section -->
+    <section class="mb-10">
+      <h2 class="text-2xl font-semibold mb-4">Facebook Marketing Tips</h2>
+      <ul id="tips-list" class="list-disc list-inside space-y-2"></ul>
+    </section>
+
+    <!-- AI Content Generator -->
+    <section class="mb-10">
+      <h2 class="text-2xl font-semibold mb-4">Content Creation AI</h2>
+      <textarea id="ai-input" class="w-full border border-blue-300 rounded p-2 mb-2" placeholder="Enter topic..."></textarea>
+      <button id="generate-btn" class="bg-blue-500 text-white px-4 py-2 rounded hover:bg-blue-600">Generate Content</button>
+      <div id="ai-output" class="mt-4 p-3 bg-blue-100 rounded"></div>
+    </section>
+
+    <!-- Talk to Shar Section -->
+    <section class="mb-10 text-center">
+      <h2 class="text-2xl font-semibold mb-4">Talk to Shar</h2>
+      <div class="space-x-4">
+        <a href="https://m.me/YOUR_PAGE_USERNAME" target="_blank" class="bg-blue-500 text-white px-4 py-2 rounded hover:bg-blue-600">Messenger</a>
+        <a href="mailto:YOUR_EMAIL" class="bg-blue-500 text-white px-4 py-2 rounded hover:bg-blue-600">Email</a>
+        <a href="https://www.facebook.com/YOUR_PAGE_USERNAME" target="_blank" class="bg-blue-500 text-white px-4 py-2 rounded hover:bg-blue-600">Facebook Page</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="bg-blue-100 p-4 text-center">&copy; 2025 Shar Maung Maung</footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
